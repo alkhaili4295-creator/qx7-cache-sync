@@ -1,13 +1,13 @@
 {
-  "version": "1.1.2",
-  "size": 108519826,
-  "sha256": "1e3d0cc77690c0daf2b84eff614b32a4ff29c7c93e772ce73c579a17af162753",
-  "notes": "- المنجم يبدأ بحرف E\n- ضغط Space تلقائيًا أول ما يوصل العداد للخط الأبيض\n- نظام تحديث داخل البرنامج بضغطة زر",
+  "version": "1.1.3",
+  "size": 108522725,
+  "sha256": "82005623f76094621a0e0033f72718a0132f0a92865f5b5527f81fdd41441454",
+  "notes": "- اكتشاف دقة الشاشة تلقائيًا (720p / 1080p / 1440p / 4K): مربع G وE وأزرار النفط وقرص المنجم\n- البرنامج يعمل كمسؤول حتى تصل ضغطات المفاتيح للعبة\n- إصلاح إعادة التشغيل بعد التحديث",
   "parts": [
-    "releases/1.1.2/part_00",
-    "releases/1.1.2/part_01",
-    "releases/1.1.2/part_02",
-    "releases/1.1.2/part_03"
+    "releases/1.1.3/part_00",
+    "releases/1.1.3/part_01",
+    "releases/1.1.3/part_02",
+    "releases/1.1.3/part_03"
   ],
   "page": "https://github.com/alkhaili4295-creator/qx7-cache-sync"
 }
